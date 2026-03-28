@@ -3,8 +3,6 @@
     void DisplayInfo(); // ✅ ONLY method signature
 }
 
-
-
 class Book : IReadable
 {// creating ireadble
 
@@ -53,6 +51,7 @@ class NonFictionBook : Book
     public override void DisplayInfo()
     {
         Console.WriteLine($"[Non-Fiction - {Subject}] {Title} by {Author} ({Year})");
+
     }
 }
 
@@ -60,7 +59,7 @@ class NonFictionBook : Book
 // Main Firse exicution section
 class Program
 {
-    static void Main()
+    static void Main(string[] args)
     {
         List<Book> library = new List<Book>();
 
